@@ -1,0 +1,13 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="PersonalFinanceProApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+    <option name="ACTIVE_PROFILES" value="dev" />
+    <envs>
+      <env name="ENV_VR" value="im-from-env-varaible" />
+    </envs>
+    <module name="PersonalFinancePro" />
+    <option name="SPRING_BOOT_MAIN_CLASS" value="com.icbt.msc.PersonalFinancePro.PersonalFinanceProApplication" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
